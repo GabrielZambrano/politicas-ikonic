@@ -4,21 +4,21 @@
 
 // Configuración de Firebase
 const FIREBASE_CONFIG = {
-  apiKey: "AIzaSyCUTZiBz1KwdzY6NL6IE9wtm2OKVRx227U",
-  authDomain: "servicetes-6b474.firebaseapp.com",
-  projectId: "servicetes-6b474",
-  storageBucket: "servicetes-6b474.firebasestorage.app",
-  messagingSenderId: "49955890592",
-  appId: "1:49955890592:web:f432ac165ced97613770c5",
-  measurementId: "G-L4C46X7GJH"
+  apiKey: "AIzaSyCKLLJy-LefLjtoNJbK_u0qzlEEfO3TmnQ",
+  authDomain: "ikonic-48675.firebaseapp.com",
+  projectId: "ikonic-48675",
+  storageBucket: "ikonic-48675.firebasestorage.app",
+  messagingSenderId: "253352656426",
+  appId: "1:253352656426:web:6a5da13c42487b7e26cd53",
+  measurementId: "G-D5PNEKYTM7"
 };
 
 // Configuración de la empresa
 const COMPANY_CONFIG = {
-  name: "Alotaxi",
-  phone: "+59175762222",
-  email: "info@alotaxi.com",
-  address: "Potosí, Bolivia"
+  name: "Ikonic",
+  phone: "+593961376600",
+  email: "info@ikonic.com",
+  address: "Quito, Ecuador"
 };
 
 // Función para obtener configuración (permite override desde variables de entorno)

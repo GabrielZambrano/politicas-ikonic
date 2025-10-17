@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Eliminar Cuenta | Alotaxi</title>
-  <meta name="description" content="Página para eliminar tu cuenta y datos de Alotaxi"/>
+  <title>Eliminar Cuenta | Ikonic</title>
+  <meta name="description" content="Página para eliminar tu cuenta y datos de Ikonic"/>
   
   <!-- Firebase SDK -->
   <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
@@ -81,7 +81,7 @@
 <body>
   <div class="container">
     <header>
-      <span class="badge">Alotaxi</span>
+      <span class="badge">Ikonic</span>
       <h1>Eliminar Mi Cuenta</h1>
       <div class="subtitle">Accede y elimina permanentemente tu cuenta y todos tus datos</div>
     </header>
@@ -104,9 +104,9 @@
              <div id="loginAlert" class="alert hidden"></div>
        
        <div class="alert alert-info" style="margin-top:20px;font-size:14px">
-         <strong>💡 Tip:</strong> Usa tu cuenta de Google vinculada a Alotaxi para un acceso rápido y seguro.
+         <strong>💡 Tip:</strong> Usa tu cuenta de Google vinculada a Ikonic para un acceso rápido y seguro.
          <br><br>
-         <strong>⚠️ Nota:</strong> Solo cuentas de Google registradas en Alotaxi pueden acceder a esta función.
+         <strong>⚠️ Nota:</strong> Solo cuentas de Google registradas en Ikonic pueden acceder a esta función.
        </div>
     </div>
 
@@ -171,7 +171,7 @@
       <div class="alert alert-success">
         <h3>✅ Cuenta Eliminada Exitosamente</h3>
         <p>Tu cuenta y todos tus datos han sido eliminados permanentemente de nuestro sistema.</p>
-        <p>Gracias por haber sido parte de Alotaxi.</p>
+        <p>Gracias por haber sido parte de Ikonic.</p>
       </div>
       
       <div style="text-align:center;margin-top:24px">
@@ -180,10 +180,10 @@
     </div>
 
     <div class="footer">
-      <p>¿Necesitas ayuda? <a href="mailto:info@alotaxi.com">Contáctanos</a></p>
-      <p><strong>Teléfono:</strong> +59175762222</p>
-      <p><strong>Dirección:</strong> Potosí, Bolivia</p>
-      <p>&copy; 2025 Alotaxi. Todos los derechos reservados.</p>
+      <p>¿Necesitas ayuda? <a href="mailto:info@ikonic.com">Contáctanos</a></p>
+      <p><strong>Teléfono:</strong> +593961376600</p>
+      <p><strong>Dirección:</strong> Quito, Ecuador</p>
+      <p>&copy; 2025 Ikonic. Todos los derechos reservados.</p>
     </div>
   </div>
 
@@ -423,7 +423,7 @@
         if (!userDoc.exists) {
           // Si es un usuario nuevo, mostrar mensaje de error
           await auth.signOut();
-          showAlert(loginAlert, 'Esta cuenta de Google no está registrada en Alotaxi. Contacta al administrador.', 'error');
+          showAlert(loginAlert, 'Esta cuenta de Google no está registrada en Ikonic. Contacta al administrador.', 'error');
           showLoginSection();
           return;
         }
